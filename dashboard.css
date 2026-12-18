@@ -24,3 +24,19 @@
   padding: 0 7px;
   cursor: pointer;
 }
+
+/* Status clicável de recebimento: — sem retorno, ✓ recebeu, ✕ não recebeu. */
+.client-received-button {
+  min-width: 42px;
+  min-height: 34px;
+  border: 1px solid var(--border, #d7e0e8);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1;
+  color: #8a999f;
+}
+.client-received-button:hover { background: #eef8f3; border-color: #8bc8a9; }
+.client-received-button:not(.empty) { color: #168c59; }
