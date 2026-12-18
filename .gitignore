@@ -1,0 +1,23 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+
+# Dependências e artefatos de build
+node_modules/
+dist/
+build/
+coverage/
+
+# Variáveis de ambiente e credenciais privadas
+.env
+.env.*
+!.env.example

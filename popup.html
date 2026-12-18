@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>iMile Captura Rápida</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="brand"><b>iMile</b> / Captura Rápida</div>
+  <p class="hint">Configure a URL do seu sistema no GitHub Pages. Depois, o botão flutuante enviará os dados capturados direto para ele.</p>
+  <label>URL da planilha
+    <input id="appUrl" type="url" placeholder="https://seuusuario.github.io/seu-repositorio/">
+  </label>
+  <button id="save">Salvar configuração</button>
+  <button id="send" class="secondary">Enviar última captura</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

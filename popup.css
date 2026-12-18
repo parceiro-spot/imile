@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { width: 320px; margin: 0; padding: 18px; color: #183447; background: #f7f9fa; font: 13px Arial, sans-serif; }
+.brand { color: #123b5d; font-size: 16px; margin-bottom: 12px; }
+.brand b { color: #21a66d; }
+.hint { color: #71808c; font-size: 11px; line-height: 1.45; }
+label { display: block; margin: 14px 0 6px; color: #526a76; font-weight: 700; font-size: 11px; }
+input { width: 100%; margin-top: 6px; padding: 9px; border: 1px solid #ccd9de; border-radius: 6px; font-size: 11px; }
+button { width: 100%; margin-top: 12px; padding: 10px; border: 0; border-radius: 6px; color: #fff; background: #123b5d; font-weight: 700; cursor: pointer; }
+button.secondary { color: #245b79; background: #e7f1f5; }
+#status { min-height: 18px; margin-top: 10px; color: #24865d; font-size: 11px; line-height: 1.35; }
